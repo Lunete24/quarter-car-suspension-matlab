@@ -69,14 +69,14 @@ $$
 
 ## Getting Started
 
-1. Clone the repository or download `ceyrek_arac_modeli.m`:
+1. Clone the repository or download `quartercar.m`:
    ```bash
    git clone https://github.com/<username>/<repository>.git
    ```
 2. In MATLAB, navigate to the folder containing the file.
 3. Run:
    ```matlab
-   ceyrek_arac_modeli
+   quartercar
    ```
 4. Enter the requested values or press **Enter** to use the defaults.
 
