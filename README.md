@@ -138,7 +138,7 @@ The program prints a modal analysis and simulation summary to the command window
 ## Code Structure
 
 ```
-ceyrek_arac_modeli.m
+quartercar.m
 ├── 1) User input
 ├── 2) Model setup and modal analysis
 ├── 3) Simulation and summary
